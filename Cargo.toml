@@ -1,0 +1,9 @@
+[package]
+name = "vulkan-fp64-vs-fp32-compute"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+benchmark = "0.8.0"
+vulkano = { git = "https://github.com/vulkano-rs/vulkano.git" }
+vulkano-shaders = { git = "https://github.com/vulkano-rs/vulkano.git" }
